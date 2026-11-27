@@ -230,6 +230,10 @@ Recommendation: **itch.io for games that are shareable, Vercel directly for prot
 
 ## Change Log
 
+### Stack City and Écorché 3D homepage cards — 27 November 2026
+
+Added the Stack City game pitch and Écorché 3D anatomy atlas to the Live grid. Stack City uses its pitch splash art. The Écorché 3D thumbnail uses Arthur Klein’s atlas render, adapted from Z-Anatomy and BodyParts3D by the Database Center for Life Science and displayed cropped. See the [atlas model credits](https://ecorche3d.utilityinfielder.com/#/credits) and [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ### VR High School homepage feature — 2 November 2026
 
 Added VR High School as a game pitch linking to `https://vrhs.utilityinfielder.com`. The project card uses Art's supplied title artwork; the opening carousel slide uses the pitch-page hero artwork. Both images are stored locally. The Live grid now starts with Project Ocean and VR High School, followed by Gateaux and Ultraviolet in the second row. Verify with `npm run build` and check the homepage card order, carousel image, and pitch links in the local preview.

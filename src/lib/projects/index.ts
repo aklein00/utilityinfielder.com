@@ -88,6 +88,30 @@ export const projects: Project[] = [
     image: "/assets/images/projects/ultraviolet.png",
   },
   {
+    id: "stack-city",
+    name: "Stack City",
+    description:
+      "A game pitch about managing a city budget and making tradeoffs to host the Games.",
+    status: "live",
+    href: "https://stackcity.utilityinfielder.com/",
+    isExternal: true,
+    tags: ["game pitch", "art direction", "financial literacy"],
+    image: "/assets/images/projects/stack-city.jpg",
+    imagePosition: "center 15%",
+  },
+  {
+    id: "ecorche-3d",
+    name: "Écorché 3D",
+    description:
+      "An interactive anatomy atlas for exploring muscles, bones, and how the body moves.",
+    status: "live",
+    href: "https://ecorche3d.utilityinfielder.com/",
+    isExternal: true,
+    tags: ["tool", "3D", "anatomy"],
+    image: "/assets/images/projects/ecorche-3d.webp",
+    imagePosition: "center 5%",
+  },
+  {
     id: "imagefarm",
     name: "ImageFarm",
     description:
