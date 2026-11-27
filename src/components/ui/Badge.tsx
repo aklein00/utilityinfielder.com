@@ -1,13 +1,15 @@
 import { cn } from "@/lib/utils";
-import type { ProjectStatus } from "@/lib/projects";
+import type { ProjectKind, ProjectStatus } from "@/lib/projects";
+
+type BadgeVariant = ProjectStatus | ProjectKind;
 
 interface BadgeProps {
-  status: ProjectStatus;
+  variant: BadgeVariant;
   className?: string;
 }
 
-const statusConfig: Record<
-  ProjectStatus,
+const badgeConfig: Record<
+  BadgeVariant,
   { label: string; className: string }
 > = {
   live: {
@@ -25,15 +27,23 @@ const statusConfig: Record<
     className:
       "bg-[#1a1a22] text-[#8888cc] border border-[#2a2a3a]",
   },
+  pitch: {
+    label: "Pitch",
+    className: "bg-amber-950 text-amber-300 border border-amber-800",
+  },
+  study: {
+    label: "Study",
+    className: "bg-cyan-950 text-cyan-300 border border-cyan-800",
+  },
 };
 
-export default function Badge({ status, className }: BadgeProps) {
-  const { label, className: statusClass } = statusConfig[status];
+export default function Badge({ variant, className }: BadgeProps) {
+  const { label, className: variantClass } = badgeConfig[variant];
   return (
     <span
       className={cn(
         "inline-block px-2 py-0.5 text-[10px] font-semibold uppercase tracking-widest rounded-sm",
-        statusClass,
+        variantClass,
         className
       )}
     >

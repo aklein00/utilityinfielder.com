@@ -87,7 +87,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               )}
             </h3>
             <div className="flex items-center gap-1 shrink-0 mt-0.5">
-              <Badge status={project.status} />
+              <Badge variant={project.kind ?? project.status} />
               {project.isBeta && (
                 <span className="inline-block px-2 py-0.5 text-[10px] font-semibold uppercase tracking-widest rounded-sm bg-amber-950 text-amber-400 border border-amber-800">
                   Beta

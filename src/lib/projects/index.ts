@@ -1,10 +1,13 @@
 export type ProjectStatus = "live" | "coming-soon" | "wip";
+export type ProjectKind = "pitch" | "study";
 
 export interface Project {
   id: string;
   name: string;
   description: string;
   status: ProjectStatus;
+  /** Optional card badge for the type of project. */
+  kind?: ProjectKind;
   /**
    * Where the project lives when clicked.
    * - Internal routes: relative path, e.g. "/jobbybobby"
@@ -93,9 +96,10 @@ export const projects: Project[] = [
     description:
       "A game pitch about managing a city budget and making tradeoffs to host the Games.",
     status: "live",
+    kind: "pitch",
     href: "https://stackcity.utilityinfielder.com/",
     isExternal: true,
-    tags: ["game pitch", "art direction", "financial literacy"],
+    tags: ["art direction", "financial literacy"],
     image: "/assets/images/projects/stack-city.jpg",
     imagePosition: "center 15%",
   },
@@ -105,11 +109,11 @@ export const projects: Project[] = [
     description:
       "An interactive anatomy atlas for exploring muscles, bones, and how the body moves.",
     status: "live",
+    kind: "study",
     href: "https://ecorche3d.utilityinfielder.com/",
     isExternal: true,
     tags: ["tool", "3D", "anatomy"],
-    image: "/assets/images/projects/ecorche-3d.webp",
-    imagePosition: "center 5%",
+    image: "/assets/images/projects/ecorche-3d-arm-study.webp",
   },
   {
     id: "imagefarm",
