@@ -125,8 +125,8 @@ export const projects: Project[] = [
     isExternal: true,
     isBeta: true,
     tags: ["game", "arcade", "3D"],
-    image: "/assets/images/projects/snowy-shift.webp",
-    imagePosition: "center 16%",
+    image: "/assets/images/projects/snowy-shift-enemies.webp",
+    imagePosition: "center 62%",
   },
   {
     id: "imagefarm",
