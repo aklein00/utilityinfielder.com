@@ -116,6 +116,19 @@ export const projects: Project[] = [
     image: "/assets/images/projects/ecorche-3d-arm-study.webp",
   },
   {
+    id: "snowy-shift",
+    name: "Snowy Shift",
+    description:
+      "Defend Santa’s workshop from a snow monster horde in a 90-second solo arcade run.",
+    status: "live",
+    href: "https://snowyshift.utilityinfielder.com/play.html",
+    isExternal: true,
+    isBeta: true,
+    tags: ["game", "arcade", "3D"],
+    image: "/assets/images/projects/snowy-shift.webp",
+    imagePosition: "center 16%",
+  },
+  {
     id: "imagefarm",
     name: "ImageFarm",
     description:
