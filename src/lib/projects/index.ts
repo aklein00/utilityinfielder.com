@@ -86,10 +86,10 @@ export const projects: Project[] = [
     status: "live",
     href: "https://snowyshift.utilityinfielder.com/play.html",
     isExternal: true,
-    isBeta: true,
+    isAlpha: true,
     tags: ["game", "arcade", "3D"],
-    image: "/assets/images/projects/snowy-shift-enemies.webp",
-    imagePosition: "center 62%",
+    image: "/assets/images/projects/snowy-shift-panorama.webp",
+    imagePosition: "62% center",
   },
   {
     id: "ecorche-3d",
