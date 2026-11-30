@@ -8,18 +8,17 @@ interface ProjectCardProps {
 }
 
 function CardWrapper({
-  project,
+  href,
+  isExternal,
   children,
-}: ProjectCardProps & { children: React.ReactNode }) {
-  const isClickable = project.status === "live" && project.href !== null;
-
-  if (!isClickable || !project.href) {
+}: Pick<Project, "href" | "isExternal"> & { children: React.ReactNode }) {
+  if (!href) {
     return <div className="group block cursor-default">{children}</div>;
   }
-  if (project.isExternal) {
+  if (isExternal) {
     return (
       <a
-        href={project.href}
+        href={href}
         target="_blank"
         rel="noopener noreferrer"
         className="group block no-underline hover:no-underline"
@@ -29,17 +28,18 @@ function CardWrapper({
     );
   }
   return (
-    <Link href={project.href} className="group block no-underline hover:no-underline">
+    <Link href={href} className="group block no-underline hover:no-underline">
       {children}
     </Link>
   );
 }
 
 export default function ProjectCard({ project }: ProjectCardProps) {
-  const isClickable = project.status === "live" && project.href !== null;
+  const href = project.status === "live" || project.kind === "pitch" ? project.href : null;
+  const isClickable = Boolean(href);
 
   return (
-    <CardWrapper project={project}>
+    <CardWrapper href={href} isExternal={project.isExternal}>
       <div
         className="h-full rounded-sm border transition-shadow duration-200 group-hover:shadow-[0_0_0_1px_rgba(224,123,57,0.45)]"
         style={{
